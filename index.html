@@ -639,7 +639,7 @@ html[lang="ar"] .atx .big{line-height:1.6}
 (function(){
 "use strict";
 var lang='en';
-try{var s=localStorage.getItem('nm-lang2'); if(s) lang=s; else if((navigator.language||'').indexOf('ar')===0) lang='ar';}catch(e){}
+try{var s=localStorage.getItem('nm-lang2'); if(s==='ar'||s==='en') lang=s;}catch(e){}
 function T(v){return Array.isArray(v)?v[lang==='ar'?1:0]:v;}
 function $(id){return document.getElementById(id);}
 
